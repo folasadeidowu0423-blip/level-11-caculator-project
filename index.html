@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.css">
+    <title>Caculator</title>
+</head>
+<body>
+    <main class="main-caculator">
+        <form id="form">
+            <header>
+                <input type="text" value="0" class="Output" id="Output" disabled>
+            </header>
+             <section class="sec-calc">
+                <div class="btn-group">
+                    <button data-type="clear" type="button" value="clear" class="btn btn-grey">AC</button>
+                    <button data-type="operator" type="button" value="invert" class="btn btn-grey">+/-</button>
+                    <button data-type="operator" type="button" value="percent" class="btn btn-grey">%</button>
+                    <button data-type="operator" type="button" value="/" class="btn btn-yellow">/</button>
+                </div>
+                <div class="btn-group">
+                    <button data-type="operand" type="button" value="7" class="btn btn-dark-grey">7</button>
+                    <button data-type="operand" type="button" value="8" class="btn btn-dark-grey">8</button>
+                    <button data-type="operand" type="button" value="9" class="btn btn-dark-grey">9</button>
+                    <button data-type="operator" type="button" value="*"  class="btn btn-yellow">*</button>
+                </div>
+                <div class="btn-group">
+                    <button data-type="operand" type="button" value="4" class="btn btn-dark-grey">4</button>
+                    <button data-type="operand" type="button" value="5" class="btn btn-dark-grey">5</button>
+                    <button data-type="operand" type="button" value="6" class="btn btn-dark-grey">6</button>
+                    <button data-type="operator" type="button" value="-"  class="btn btn-yellow">-</button>
+                </div>
+                <div class="btn-group">
+                    <button data-type="operand" type="button" value="1" class="btn btn-dark-grey">1</button>
+                    <button data-type="operand" type="button" value="2" class="btn btn-dark-grey">2</button>
+                    <button data-type="operand" type="button" value="3" class="btn btn-dark-grey">3</button>
+                    <button data-type="operator" type="button" value="+"  class="btn btn-yellow">+</button>
+                </div>
+                <div class="btn-group">
+                    <button data-type="operand" type="button" value="0" class="btn btn-dark-grey">0</button>
+                    <button data-type="operand" type="button" value="."  class="btn btn-dark-grey">.</button>
+                    <button data-type="equals" value="="  class="btn btn-yellow">=</button>
+                </div>
+            </section>
+        </form>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
